@@ -1,0 +1,11 @@
+[package]
+name = "rustpy"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "rustpy"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.27.2", features = ["extension-module"] }
